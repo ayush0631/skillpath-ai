@@ -286,6 +286,3 @@ Deploy the API before the frontend. Redeploy Vite after changing build-time vari
 ## Authors
 
 **Ayush Singh** · [GitHub](https://github.com/ayush0631)
-**Pravesh Kumar Patel** . [GitHub](https://github.com/praveshpeter)
-**Vinit Kumar Singh** . [GitHub](https://github.com/vinitksingh-it)
-**Sanjana Kumari** . [GitHub](https://github.com/sanjanakrrai)
