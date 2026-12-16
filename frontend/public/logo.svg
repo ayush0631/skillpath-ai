@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">SkillPath</title>
+  <defs>
+    <linearGradient id="upper" gradientUnits="userSpaceOnUse" x1="101" y1="31" x2="118" y2="94">
+      <stop stop-color="#7421f6"/>
+      <stop offset=".47" stop-color="#6726ee"/>
+      <stop offset="1" stop-color="#3949e8"/>
+    </linearGradient>
+    <linearGradient id="lower" gradientUnits="userSpaceOnUse" x1="128" y1="63" x2="89" y2="141">
+      <stop stop-color="#5829ed"/>
+      <stop offset=".38" stop-color="#3a52f7"/>
+      <stop offset=".71" stop-color="#168ff7"/>
+      <stop offset="1" stop-color="#00dfef"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(512 512) scale(8.41) translate(-107.3 -80.1)">
+    <path fill="url(#upper)" d="M136.1 23.1C139.4 21.4 143.3 23.4 143.3 27.1V35.5Q143.3 38.1 141 39.3L84.1 68.7Q80.9 70.4 84.1 72.1L106.8 84.2Q109.2 85.5 109.2 88.1V90.8L97 97Q95.3 98 93.3 97L65.7 82.7Q62.9 81.3 62.9 77.8V63.7Q62.9 59.6 66.4 57.8Z"/>
+    <path fill="url(#lower)" d="M119.2 61.2Q121.2 60.1 123 61.1L148.3 74.2Q151.7 75.9 151.7 79.6V95Q151.7 98.2 149 99.7L77.2 137.1C73.2 139.1 68.8 136.7 68.8 132.6V124.8Q68.8 121.4 71.8 119.8L131.1 88.9C133.6 87.5 133.5 85.8 131.1 84.6L108.1 72.9Q106.1 71.9 106.1 69.9V68.4Q106.1 67.1 108.1 66.4Z"/>
+  </g>
+</svg>
