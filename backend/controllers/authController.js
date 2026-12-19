@@ -16,12 +16,11 @@ const sendVerificationEmail = async (user) => {
     await sendEmail({
       to: user.email,
       subject: 'Verify your SkillPath AI email',
-      text: `Confirm your email to activate your account (valid for 24 hours):\n${url}\n\nIf you didn't sign up, ignore this email.`,
-      html: `<p>Confirm your email to activate your account (valid for 24 hours):</p><p><a href="${url}">Verify email</a></p><p>If you didn't sign up, ignore this email.</p>`
+      htmlContent: `<p>Confirm your email to activate your account (valid for 24 hours):</p><p><a href="${url}">Verify email</a></p><p>If you didn't sign up, ignore this email.</p>`
     });
     return true;
-  } catch {
-    console.error('Verification email delivery failed');
+  } catch (err) {
+    console.error('Verification email delivery failed', err.message);
     return false;
   }
 };
@@ -152,8 +151,7 @@ export const forgotPassword = async (req, res) => {
     await sendEmail({
       to: user.email,
       subject: 'Reset your SkillPath AI password',
-      text: `Use this link to reset your password (valid for 15 minutes):\n${resetUrl}\n\nIf you didn't request this, ignore this email.`,
-      html: `<p>Use this link to reset your password (valid for 15 minutes):</p><p><a href="${resetUrl}">Reset password</a></p><p>If you didn't request this, ignore this email.</p>`
+      htmlContent: `<p>Use this link to reset your password (valid for 15 minutes):</p><p><a href="${resetUrl}">Reset password</a></p><p>If you didn't request this, ignore this email.</p>`
     });
   } catch (err) {
     console.error('Password reset email failed:', err.message);
